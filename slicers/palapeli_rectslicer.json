@@ -40,6 +40,7 @@
                 "Name[sv]": "Stefan Majewsky",
                 "Name[tr]": "Stefan Majewsky",
                 "Name[uk]": "Stefan Majewsky",
+                "Name[uz]": "Stefan Majewsky",
                 "Name[zh_CN]": "Stefan Majewsky",
                 "Name[zh_TW]": "Stefan Majewsky"
             }
@@ -93,6 +94,7 @@
         "Name[sv]": "Rektangulära bitar",
         "Name[tr]": "Dikdörtgen parçalar",
         "Name[uk]": "Прямокутні шматочки",
+        "Name[uz]": "Töğri törtburçak bölaklar",
         "Name[zh_CN]": "矩形拼图",
         "Name[zh_TW]": "矩形拼圖片",
         "Version": "0.3"
