@@ -16,7 +16,6 @@ kcoreaddons_add_plugin(palathumbcreator
     INSTALL_NAMESPACE "kf6/thumbcreator"
 )
 target_link_libraries(palathumbcreator
-    KF6::KIOCore
     KF6::KIOGui
     KF6::Archive
 )
