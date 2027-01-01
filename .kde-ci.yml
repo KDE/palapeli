@@ -24,3 +24,4 @@ Dependencies:
 
 Options:
  require-passing-tests-on: ['Linux', 'FreeBSD', 'Windows']
+ enable-ubsan: true
